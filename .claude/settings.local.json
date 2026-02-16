@@ -12,7 +12,12 @@
       "Bash(firebase login:*)",
       "Bash(firebase experiments:enable:*)",
       "Bash(NODE_TLS_REJECT_UNAUTHORIZED=0 firebase deploy:*)",
-      "mcp__serena__list_dir"
+      "mcp__serena__list_dir",
+      "Bash(git update-ref:*)",
+      "Bash(git reflog expire:*)",
+      "Bash(git gc:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)"
     ]
   }
 }
